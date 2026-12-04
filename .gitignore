@@ -1,0 +1,9 @@
+# Local settings with your network address, serial port and password
+config.py
+
+# macOS and editor files
+.DS_Store
+.claude/
+__pycache__/
+*.pyc
+.venv/
